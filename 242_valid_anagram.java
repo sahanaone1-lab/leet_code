@@ -20,6 +20,12 @@ class Solution {
             }
 
         }
+        for(char n:buck.keySet()){
+            if(buck.get(n)!=0){
+                return false;
+            }
+
+        }
         return true;
     }
 }
